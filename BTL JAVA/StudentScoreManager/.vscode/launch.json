@@ -1,0 +1,19 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Main",
+      "request": "launch",
+      "mainClass": "com.example.scoremanager.Main",
+      "projectName": "StudentScoreManager_d79ca25f"
+    },
+    {
+      "type": "java",
+      "name": "Launch StudentScoreManager",
+      "request": "launch",
+      "mainClass": "com.example.scoremanager.Main",
+      "projectName": "StudentScoreManager"
+    }
+  ]
+}
